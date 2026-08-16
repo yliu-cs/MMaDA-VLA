@@ -1,3 +1,5 @@
+
+
 # 🤖 MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation
 
 <div align="center">
@@ -120,6 +122,7 @@ pip install imageio[ffmpeg] robosuite==1.4.1 bddl easydict cloudpickle gym
 git clone --recurse-submodules https://github.com/yliu-cs/calvin.git
 cd calvin
 bash install.sh
+cd ..
 
 # Launch evaluation server
 python mmadavla/eval/flask/server.py \
